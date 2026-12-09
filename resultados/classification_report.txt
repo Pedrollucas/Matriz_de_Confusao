@@ -1,0 +1,68 @@
+                          precision    recall  f1-score   support
+
+               Algoritmo       1.00      1.00      1.00         5
+               Antivírus       0.83      1.00      0.91         5
+                 Arquivo       1.00      0.80      0.89         5
+                  Arroba       0.83      1.00      0.91         5
+                  Atalho       1.00      1.00      1.00         5
+                  Backup       1.00      0.80      0.89         5
+                 Binário       1.00      1.00      1.00         5
+               Bloqueado       0.83      1.00      0.91         5
+               Bluetooth       0.71      1.00      0.83         5
+                     CPU       1.00      1.00      1.00         5
+       Cartão de Memória       1.00      0.60      0.75         5
+               Compactar       0.83      1.00      0.91         5
+              Computador       1.00      1.00      1.00         5
+            Configuração       1.00      1.00      1.00         5
+                  Cooler       1.00      1.00      1.00         5
+                  Código       1.00      1.00      1.00         5
+                 Deletar       1.00      0.60      0.75         5
+            Descompactar       1.00      1.00      1.00         5
+       Download   Baixar       1.00      0.80      0.89         5
+                   Drive       1.00      1.00      1.00         5
+                Duplicar       1.00      1.00      1.00         5
+                  E-mail       1.00      1.00      1.00         5
+Equipamentos eletronicos       1.00      1.00      1.00         5
+                   Excel       1.00      1.00      1.00         5
+                  Fechar       1.00      1.00      1.00         5
+            Fibra Óptica       1.00      1.00      1.00         5
+                Formatar       0.80      0.80      0.80         5
+                  Google       0.71      1.00      0.83         5
+                Hardware       1.00      1.00      1.00         5
+                  Imagem       1.00      1.00      1.00         5
+             Informática       1.00      1.00      1.00         5
+               Interface       0.83      1.00      0.91         5
+                Internet       1.00      0.80      0.89         5
+                    Link       1.00      1.00      1.00         5
+                   Linux       1.00      1.00      1.00         5
+             Memoria_ram       1.00      1.00      1.00         5
+               Minimizar       1.00      1.00      1.00         5
+       Navegador Explore       1.00      1.00      1.00         5
+            Número de IP       1.00      1.00      1.00         5
+                   Pasta       1.00      1.00      1.00         5
+               Photoshop       1.00      1.00      1.00         5
+              PowerPoint       1.00      1.00      1.00         5
+             Programador       1.00      0.80      0.89         5
+                   Redes       1.00      1.00      1.00         5
+              Selecionar       1.00      0.80      0.89         5
+                Servidor       1.00      1.00      1.00         5
+                    Site       0.71      1.00      0.83         5
+                Software       0.83      1.00      0.91         5
+                 Teclado       0.83      1.00      0.91         5
+              Tecnologia       1.00      1.00      1.00         5
+                  WebCam       0.83      1.00      0.91         5
+                    Wifi       0.83      1.00      0.91         5
+                    Word       1.00      1.00      1.00         5
+                    abas       1.00      1.00      1.00         5
+                compilar       1.00      0.80      0.89         5
+           estabilizador       1.00      1.00      1.00         5
+                  hacker       1.00      0.60      0.75         5
+                importar       1.00      0.80      0.89         5
+                   mouse       1.00      1.00      1.00         5
+               programas       1.00      0.80      0.89         5
+                roteador       1.00      1.00      1.00         5
+                 windows       1.00      1.00      1.00         5
+
+                accuracy                           0.95       310
+               macro avg       0.96      0.95      0.95       310
+            weighted avg       0.96      0.95      0.95       310
